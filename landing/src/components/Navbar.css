@@ -1,0 +1,27 @@
+.nav_bar{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    color: white;
+    background-color: black;
+    border-radius: 10px;
+}
+.nav_bar .first_end{
+    display: flex;
+    gap: 20px;
+}
+.nav_bar .final_end{
+    display: flex;
+    gap: 10px;
+}
+.nav_bar .final_end a{
+    color: white;
+}
+.nav_bar .first_end input{
+    background-color: black;
+    border: 3px solid white;
+    border-radius: 20px;
+    padding: 5px;
+    padding-left: 15px;
+    color: white;
+}
